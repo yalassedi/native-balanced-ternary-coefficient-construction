@@ -1,0 +1,18 @@
+Dual-License Notice
+===================
+
+This artifact is released under a dual-license structure:
+
+1. Source code and executable scripts are licensed under the MIT License.
+   See: LICENSE-CODE-MIT.txt
+
+2. Data files, output artifacts, evidence tables, documentation, README text, and related research outputs are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+   See: LICENSE-DATA-CC-BY-4.0.txt
+
+Rationale
+---------
+This split is intended to protect reuse of the code under a permissive software license while making the research data and outputs citable and reusable with attribution.
+
+Copyright
+---------
+Copyright (c) 2026 Younus M. Younus

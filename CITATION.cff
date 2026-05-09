@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Native Balanced-Ternary Arithmetic for Certified Polynomial-Coefficient Construction"
+message: "If you use this artifact, please cite it as below."
+type: software
+authors:
+  - family-names: "Younus"
+    given-names: "Younus M."
+version: "1.0.0"
+date-released: "2026-05-09"
+license: "MIT"
+keywords:
+  - balanced ternary
+  - signed-digit arithmetic
+  - certified arithmetic
+  - reproducible computation
+
+# Add these two fields after creating the public GitHub repository and Zenodo record:
+# repository-code: "https://github.com/<username>/<repo-name>"
+# doi: "10.5281/zenodo.<record-number>"
