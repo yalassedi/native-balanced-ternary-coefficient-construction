@@ -15,5 +15,5 @@ keywords:
   - reproducible computation
 
 # Add these two fields after creating the public GitHub repository and Zenodo record:
-# repository-code: "https://github.com/<username>/<repo-name>"
-# doi: "10.5281/zenodo.<record-number>"
+# repository-code: "https://github.com/yalassedi/native-balanced-ternary-coefficient-construction"
+# doi: "10.5281/zenodo.20096345"
